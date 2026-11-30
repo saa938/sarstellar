@@ -10,8 +10,11 @@ plays NISAR's passes like beats: a forest that is cut **falls**, rice standing i
 A model trained on independent US reference sites names the move for every hectare, anywhere
 NISAR flies.
 
-[Open the site](https://www.sarstellar.earth/) · [30-second demo](https://www.sarstellar.earth/demo/)
+[Open the site](https://www.sarstellar.earth/) · [Seven-slide demo](https://www.sarstellar.earth/map/demo/)
 · NASA Space Apps Challenge 2026, "Dancing with the SARs"
+
+**NASA Space Apps Challenge 2026 Global Nominee.** The Mountain House local judges chose SARstellar
+as one of two projects (of 19 submitted) to advance to NASA's Global Judging.
 
 ## The moves
 
